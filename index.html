@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NGO Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Helping Hands NGO</h1>
+    <nav>
+      <a href="#about">About Us</a>
+      <a href="#volunteer">Volunteer</a>
+      <a href="#" onclick="openModal('login')">Login</a>
+      <a href="#" onclick="openModal('register')">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="images/ngo2.jpeg" alt="NGO Hero">
+    <div class="hero-text">
+      <Marquee>Empowering Lives, One Step at a Time</Marquee>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="text">
+      <h2>About Us</h2>
+      <p>
+        We are a non-profit organization committed to bringing positive change by empowering underprivileged communities through education, healthcare, and sustainable development. Our mission is to uplift lives and provide equal opportunities to all, regardless of their background or circumstances.
+      </p>
+      <p>
+        Through various initiatives including free education programs, health checkup camps, food drives, and women empowerment workshops, we strive to build a stronger, more inclusive society. Our volunteers and donors play a key role in making our vision a reality.
+      </p>
+      <p>
+        We believe that small acts of kindness can bring monumental transformations. Join us in our journey to make the world a better place—one step at a time.
+      </p>
+    </div>
+    <img src="images/ngo1.jpeg" alt="About NGO">
+  </section>
+
+  <section id="volunteer" class="section volunteer">
+    <img src="images/ngo.jpeg" alt="Volunteer Image">
+    <div class="text">
+      <h2>Volunteer With Us</h2>
+      <form id="volunteerForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="City" required>
+        <textarea placeholder="Why do you want to volunteer?" required></textarea>
+        <button type="button" id="submitBtn">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal('login')" class="close">&times;</span>
+      <h2>Login</h2>
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button type="button" id="loginBtn">Login</button>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div id="registerModal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal('register')" class="close">&times;</span>
+      <h2>Register</h2>
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button type="button" id="registerBtn">Register</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="contact">
+      <h3>Contact Us</h3>
+      <p>Email: contact@helpinghands.org</p>
+      <p>Phone: +91-9876543210</p>
+      <p>Location: Mumbai, India</p>
+    </div>
+    <p>&copy; 2025 Helping Hands NGO. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
